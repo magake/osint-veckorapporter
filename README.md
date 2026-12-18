@@ -7,3 +7,9 @@ Svenskspråkig bevakning av kriget i Ukraina och säkerhetsläget i Sveriges nä
 - [Veckoarkiv](veckorapporter/)
 
 Rapporterna skiljer mellan verifierade händelser, uppgifter från enskilda källor och redaktionella bedömningar. Uppgifter som återges i flera medier räknas som en källkedja när medierna bygger på samma ursprungskälla.
+
+## Upplägg för kommande veckorapporter
+
+Börja med vad som är nytt i **USA**, **EU** och **EU:s närområde** sedan föregående utgåva. Ange för varje område om det nya ändrar den stående lägesbedömningen, stärker den eller ännu ger för svagt stöd för en ändring. Om ingen relevant förändring har kunnat verifieras, skriv det och ange vad som följs härnäst.
+
+För USA följs Vita huset, kongressen, säkerhetspolitiska opinionsbildare och väljare var för sig. För EU skiljs gemensamma beslut från medlemsländernas politik, genomförande och väljaropinion. Därefter följer militär utveckling, försörjning och hybridhot i den mån de har betydelse för lägesbilden.
