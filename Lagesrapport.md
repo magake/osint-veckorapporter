@@ -1,6 +1,14 @@
 # Lägesrapport · Ukraina och Sveriges närområde
 
-**Baslinje 18 december 2026.** Bedömningshorisont till mitten av februari 2027. Se [Veckorapport-2026-v51.md](veckorapporter/Veckorapport-2026-v51.md) för de senaste händelserna och källorna.
+**Uppdaterad 26 december 2026.** Baslinje 18 december. Bedömningshorisont till mitten av februari 2027. Se [veckorapporten för vecka 52](veckorapporter/Veckorapport-2026-v52.md) för händelser och källor.
+
+## Samlad bedömning den 26 december
+
+**Grundbedömningen kvarstår, med måttlig säkerhet.** Striderna bedöms fortsätta in i 2027. Den USA-medlade julpausen gav ett kort uppehåll i de större luftangreppen. Båda sidor anklagade varandra för överträdelser och Ryssland angrep Kyiv kort efter pausens slut. USA:s roll i medlingen är tydlig. Efterkrigsgarantier och aviserade amerikanska luftvärnsleveranser behöver fortfarande följas upp. Om parterna enas om ett längre uppehåll med fungerande övervakning bör bedömningen av stridsintensiteten omprövas. [Reuters om julpausen](https://theprint.in/world/christmas-truce-takes-hold-in-war-weary-ukraine-west-calls-for-longer-ceasefire/3135586/) · [Reuters om Kyiv](https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/) · [EU:s och de europeiska ledarnas uttalande](https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/)
+
+**EU:s stöd har fått ytterligare finansiell effekt.** Kommissionens utbetalning på 9,82 miljarder euro den 22 december stärker Ukrainas finansiering på kort sikt. Beslut om ny flerårig finansiering och leveransernas praktiska effekt är fortsatt avgörande för bedömningen bortom den närmaste perioden. I Serbien är orsaken till explosionerna vid ammunitionsfabriken under utredning. Följ regeringens reform- och sanktionsbeslut för att bedöma om landets linje förändras. [EU-kommissionen om utbetalningen](https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en) · [AP om fabriksutredningen](https://apnews.com/article/f122a833fc614e47035dba7563c57685)
+
+**Sveriges närområde.** Säkerhetspolisens svenska sabotageutredning och Finlands utredning av en misstänkt luftrumskränkning följs vidare. De båda fallen ger hittills inget offentligt underlag för en gemensam ansvarstillskrivning eller en ändrad svensk hotbedömning. [Säkerhetspolisen](https://via.tt.se/pressmeddelande/4702645/person-haktad-misstankt-for-forberedelse-till-sabotage?lang=sv&publisherId=3236713) · [Finlands gränsbevakningsväsende](https://www.epressi.com/tiedotteet/turvallisuus/gransbevakningsvasendet-utreder-misstankt-krankning-av-territoriet-den-23.12.2026.html?c=Laki)
 
 ## Ukraina
 
@@ -8,7 +16,7 @@ Rysk försörjning i söder är under återkommande press. Angreppen har orsakat
 
 Vid fronten rapporteras både ryska framsteg i delar av Donetsk och ukrainska lokala motanfall. Min grundbedömning för de närmaste 4–8 veckorna är att striderna fortsätter och att återkommande avbrott ger ojämna lokala försörjningseffekter. Bedömningen har måttligt stöd. Den bygger på att Ryssland även fortsättningsvis kan återställa eller ersätta delar av förlorad transportkapacitet. Varaktiga trafikbegränsningar tillsammans med oberoende uppgifter om uteblivna leveranser och minskad verksamhet i samma förband skulle stärka bedömningen att avbrotten fått varaktig effekt vid fronten. En verifierad återgång till stabil godstrafik skulle tala för mindre betydande följder.
 
-Julvapenvilorna kan ge korta uppehåll. Om flera uppehåll faktiskt genomförs och följs av en förlängd överenskommelse skulle det ge stöd för en annan bedömning av stridsintensiteten. Kremls besked om Svarta havet var villkorat.
+Den första julpausen gav ett kort uppehåll i de större luftangreppen. Båda parter rapporterade fortsatta strider och angreppen mot Kyiv återupptogs kort efter att pausen löpt ut. Nästa prövning är om de återstående pauserna följs och kan förlängas med verifierbar efterlevnad. Kremls tidigare besked om Svarta havet var villkorat. [ISW, 24 december](https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-24-2026/) · [Reuters om Kyiv](https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/)
 
 Källor: [Reuters om transporterna](https://www.reuters.com/world/china/ukraine-strains-russian-logistics-with-crimean-bridge-strikes-2026-11-20/) · [Reuters om fronten](https://www.reuters.com/business/aerospace-defense/ukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-2026-12-13/) · [Reuters om vapenvilorna](https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/)
 
