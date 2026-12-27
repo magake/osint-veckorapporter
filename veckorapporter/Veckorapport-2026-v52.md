@@ -1,6 +1,6 @@
 # Veckorapport 2026 · vecka 52
 
-**Rapportperiod 19–25 december 2026.** Fredagsrapporten från den 25 december kompletterades den 26 december med uppgifterna om angreppet efter julpausen. Jämförelse med [vecka 51](Veckorapport-2026-v51.md). Se även den [stående lägesrapporten](../Lagesrapport.md).
+**Rapportperiod 19–25 december 2026.** Fredagsrapporten från den 25 december kompletterades den 26 december med uppgifterna om angreppet efter julpausen och den 27 december med ett reportage om Ukrainas insatser utomlands. Jämförelse med [vecka 51](Veckorapport-2026-v51.md). Se även den [stående lägesrapporten](../Lagesrapport.md).
 
 ## Vad som är nytt i USA, EU och EU:s närområde
 
@@ -29,6 +29,19 @@ Dödstalet efter explosionerna vid ammunitionsfabriken i Serbien steg till 20. A
 **Rysk landlogistik och oljeintäkter.** Ryska myndigheter rapporterade begränsad återöppning av vägtrafiken till ockuperade Krim den 25 december. Lastbilstrafiken var fortsatt stoppad enligt Reuters. Det visar att transportkapaciteten fortfarande var begränsad. Veckans källor visar inga verifierade bortfall av bränsle- eller ammunitionsleveranser till frontförband. Reuters beräknade att de ryska statliga olje- och gasintäkterna för 2026 skulle falla med omkring 6 procent. Produktionsförändringar och skatteåterbäringar påverkar utfallet. Angreppens andel av intäktsfallet är okänd. [Reuters om transporterna](https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/) · [Reuters om olje- och gasintäkterna](https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/)
 
 **Ukrainas energi.** Kyiv och flera regioner rapporterade strömavbrott efter ryska angrepp den 23 december. Angreppet efter julpausen slog enligt lokala myndigheter ut el, vatten och värme i delar av Kyiv. Återställningstiden är central för att bedöma följderna för befolkningen. [Ukrainska Pravda, 23 december](https://www.pravda.com.ua/eng/news/2026/12/23/8069061/index.amp) · [AP om följderna i Kyiv](https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0)
+
+## Ukrainas insatser mot ryska intressen utomlands
+
+New York Times publicerade den 27 december ett reportage som knyter samman insatser sedan 2023. **Veckans nyhet är den samlade bilden.** Händelserna nedan inträffade före rapportperioden. [New York Times, 27 december](https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html)
+
+| Fall | Vad som är belagt och vad som är osäkert | Källa |
+| --- | --- | --- |
+| **Libyen, november 2026** | Reuters verifierade film som visar brand efter angreppet i Benghazi. En satellitbild publicerad av AP visar den kapsejsade ryska korvetten *Merkury*. Ukraina tog på sig ansvaret. Följderna för rysk försörjning i Afrika eller i Ukraina är obelagda. | [Reuters](https://www.reuters.com/world/europe/zelenskiy-says-ukraine-sank-russian-corvette-near-libyas-coast-hit-cargo-ship-2026-11-23/) · [AP via The Washington Post](https://www.washingtonpost.com/world/2026/11/22/libya-russia-vessel-drone-benghazi/7396a146-e689-11f1-8db0-6f1e3c389e7c_story.html) |
+| **Sudan och Mali, 2023–2024** | I Sudan stödjer deltagarintervjuer och bildmaterial som visades för NYT uppgifterna om ukrainsk närvaro och sammandrabbningar med Wagner. I Mali visar ett publicerat foto ukrainska soldater tillsammans med tuaregrebeller. Ukrainas roll i anfallet mot Wagner i juli 2024 är obekräftad. | [New York Times](https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html) |
+| **Syrien, 2024** | NYT:s intervjuer och tillgång till fotografier stödjer uppgiften att ukrainska förband bistod rebeller före Assads fall. The Washington Post rapporterade om ukrainskt stöd redan i december 2024. Bidragets betydelse för regimens fall är osäker. | [New York Times](https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html) · [The Washington Post](https://www.washingtonpost.com/opinions/2024/12/10/ukraine-syria-russia-war/) |
+| **Mellanöstern, 2026** | Ukrainas presidentkansli har dokumenterat specialistteam i Saudiarabien och Qatar som bistod med luftförsvarskompetens. Zelenskyj uppgav att drygt 200 experter verkade i den större regionen. Siffran är hans offentliga uppgift. | [Ukrainas presidentkansli om Saudiarabien](https://www.president.gov.ua/en/news/prezident-zustrivsya-z-ukrayinskimi-vijskovimi-ekspertami-ya-103553) · [Ukrainas presidentkansli om Qatar](https://www.president.gov.ua/en/news/volodimir-zelenskij-zasluhav-dopovidi-ukrayinskih-ekspertiv-103589) · [Al Jazeera om antalet](https://www.aljazeera.com/news/2026/3/18/over-200-ukrainian-military-experts-in-gulf-region-to-counter-irans-drones) |
+
+**Bedömning.** Insatserna visar att Ukraina kan sätta press på ryska intressen utanför Europa. Stödet till Gulfstaterna visar också att andra länder efterfrågar ukrainsk försvarskompetens. Det kan ge Kyiv bredare säkerhetspolitiska relationer. Underlaget visar inga varaktiga följder för ryska intäkter eller resursfördelningen vid fronten. Grundbedömningen av krigets utveckling till mitten av februari 2027 kvarstår. [New York Times](https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html) · [Stående lägesrapport](../Lagesrapport.md)
 
 ## Hybridverksamhet i Europa
 
