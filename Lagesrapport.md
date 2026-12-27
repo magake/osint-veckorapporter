@@ -1,6 +1,6 @@
 # Lägesrapport · Ukraina och Sveriges närområde
 
-**Uppdaterad 27 december 2026 med Ukrainas insatser utomlands.** Baslinje 18 december. Bedömningshorisont till mitten av februari 2027. Se [veckorapporten för vecka 52](veckorapporter/Veckorapport-2026-v52.md) för händelser och källor.
+**Uppdaterad 27 december 2026 med belagda transportstörningar och en fördjupad bedömning av rysk logistik.** Baslinje 18 december. Bedömningshorisont till mitten av februari 2027. Se [veckorapporten för vecka 52](veckorapporter/Veckorapport-2026-v52.md) för händelser och källor.
 
 ## Samlad bedömning den 27 december
 
@@ -10,7 +10,7 @@
 
 **Sveriges närområde.** Finlands statsledning bedömer att föremålet som sköts ned den 23 december med mycket stor sannolikhet var en rysk kryssningsrobot av typen Ch-101 (Kh-101). Den finska gränsbevakningen identifierar flygplanet i en andra händelse, utanför Borgå den 25 december, som ett An-124 från Rysslands väpnade styrkor. Den misstänkta luftrumskränkningen i det andra fallet utreds. Finland har hittills sett otillräckliga skäl att bedöma robotintrånget som avsiktligt riktat mot Finland. Händelserna stärker bedömningen att kriget kan orsaka farliga luftrumsincidenter och oavsiktlig eskalering i närområdet. På svensk sida utreder Säkerhetspolisen ett misstänkt sabotageärende utan offentligt utpekad statlig uppdragsgivare. [Finlands presidentkansli, 25 december](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Finlands gränsbevakning, 26 december](https://www.epressi.com/tiedotteet/turvallisuus/gransbevakningsvasendet-har-inlett-en-utredning-om-ett-misstankt-territoriellt-intrang-i-finska-viken.html) · [Säkerhetspolisen](https://via.tt.se/pressmeddelande/4702645/person-haktad-misstankt-for-forberedelse-till-sabotage?lang=sv&publisherId=3236713)
 
-**Ukrainas internationella handlingsutrymme.** Belagda insatser utanför Ukraina breddar den strategiska bilden. Ukraina kan sätta press på ryska intressen utomlands och andra länder efterfrågar landets försvarskompetens. Sambandet med rysk uthållighet vid fronten och med förhandlingsläget är ännu obelagt. Grundbedömningen för perioden kvarstår, med måttlig säkerhet. Om oberoende källor visar varaktiga ryska resursomfördelningar eller betydande försörjnings- eller intäktsbortfall till följd av insatserna, bör effekten på den ryska uthålligheten omprövas. [Veckorapportens källgenomgång](veckorapporter/Veckorapport-2026-v52.md#ukrainas-insatser-mot-ryska-intressen-utomlands)
+**Ukrainas internationella handlingsutrymme och rysk logistik.** Underlaget visar att pressen på ryska transporter sträcker sig utanför krigets närområde. En separat rysk konvoj med militärfordon avbröt sin planerade färd mot Libyen efter angreppet i Benghazi. Hur mycket sådana avbrott påverkar samlade ryska leveranser och uthålligheten vid fronten är ännu obelagt. Efterfrågan på Ukrainas försvarskompetens ger samtidigt Kyiv fler internationella kontakter. [Veckorapportens källgenomgång](veckorapporter/Veckorapport-2026-v52.md#ukrainas-insatser-mot-ryska-intressen-utomlands)
 
 ## Ukraina
 
@@ -21,6 +21,12 @@ Vid fronten rapporteras både ryska framsteg i delar av Donetsk och ukrainska lo
 Den första julpausen gav ett kort uppehåll i de större luftangreppen. Båda parter rapporterade fortsatta strider och angreppen mot Kyiv återupptogs kort efter att pausen löpt ut. Nästa prövning är om de återstående pauserna följs och kan förlängas med verifierbar efterlevnad. Kremls tidigare besked om Svarta havet var villkorat. [ISW, 24 december](https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-24-2026/) · [Reuters om Kyiv](https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/)
 
 Källor: [Reuters om transporterna](https://www.reuters.com/world/china/ukraine-strains-russian-logistics-with-crimean-bridge-strikes-2026-11-20/) · [Reuters om fronten](https://www.reuters.com/business/aerospace-defense/ukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-2026-12-13/) · [Reuters om vapenvilorna](https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/)
+
+### Rysk logistik
+
+**Belagda effekter.** På land har Ryssland behövt stänga och lägga om transporter till ockuperade Krim. Till sjöss finns dokumenterade avbrott för enskilda fartyg och uppgifter från flera källor om att materielkonvojen mot Libyen vände efter angreppet i Benghazi. I Svarta havet har branschkällor redovisat högre offererade krigsriskpremier efter angrepp på tankfartyg. Uppföljningen visar olika slags störningar i transportleden. För frontförbanden saknas fortfarande verifierade uppgifter om uteblivna leveranser av bränsle eller ammunition till följd av dessa avbrott. [Reuters om Krim](https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/) · [Reuters om konvojen](https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/) · [Veckorapportens genomgång](veckorapporter/Veckorapport-2026-v52.md#belagda-effekter-på-transporter-och-förband)
+
+**Bedömning till mitten av februari 2027, med måttlig säkerhet.** Det finns nu stöd för att ukrainska insatser kan fördröja eller avbryta enskilda ryska materieltransporter även på väg till tredje land. Effekten på rysk uthållighet beror på hur snabbt transporter kan återupptas, ersättas eller gå en annan väg. Grundbedömningen om fortsatt strid och ojämna lokala försörjningseffekter vid fronten kvarstår. Om oberoende källor belägger återkommande uteblivna leveranser, en varaktig rysk omfördelning av transportresurser eller mätbara bortfall av exportvolymer eller intäkter som kan knytas till insatserna, bör bedömningen omprövas.
 
 ## Strategisk bedömning · Nato, Ryssland, Ukraina och USA
 
