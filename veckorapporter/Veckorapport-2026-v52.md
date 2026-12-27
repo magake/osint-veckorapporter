@@ -1,6 +1,6 @@
 # Veckorapport 2026 · vecka 52
 
-**Rapportperiod 19–25 december 2026.** Fredagsrapporten från den 25 december kompletterades den 26 december med uppgifterna om angreppet efter julpausen och den 27 december med en genomgång av Ukrainas insatser utomlands och deras dokumenterade följder. Jämförelse med [vecka 51](Veckorapport-2026-v51.md). Se även den [stående lägesrapporten](../Lagesrapport.md).
+**Rapportperiod 19–25 december 2026.** Fredagsrapporten från den 25 december kompletterades den 26 december med uppgifterna om angreppet efter julpausen och den 27 december med en genomgång av Ukrainas insatser utomlands och ett tillägg om nordiska hybridhot och sårbarheter. Jämförelse med [vecka 51](Veckorapport-2026-v51.md). Se även den [stående lägesrapporten](../Lagesrapport.md).
 
 ## Vad som är nytt i USA, EU och EU:s närområde
 
@@ -58,9 +58,21 @@ New York Times publicerade den 27 december ett reportage som knyter samman insat
 ## Hybridverksamhet i Europa
 
 - **Finland.** Finlands statsledning bedömer att föremålet som sköts ned den 23 december med mycket stor sannolikhet var en rysk kryssningsrobot av typen Ch-101 (Kh-101). Statsledningen såg vid avstämningen inga skäl att bedöma händelsen som avsiktligt riktad mot Finland. I den andra händelsen, utanför Borgå den 25 december, identifierar den finska gränsbevakningen flygplanet som ett An-124 från Rysslands väpnade styrkor. Huruvida flygplanet kränkte finskt luftrum är föremål för förundersökning. [Finlands presidentkansli, 25 december](https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/) · [Finlands gränsbevakning, 26 december](https://www.epressi.com/tiedotteet/turvallisuus/gransbevakningsvasendet-har-inlett-en-utredning-om-ett-misstankt-territoriellt-intrang-i-finska-viken.html)
-- **Sverige.** En person häktades misstänkt för förberedelse till sabotage. I det svenska ärendet har Säkerhetspolisen hittills inte offentligt pekat ut någon statlig uppdragsgivare. [Säkerhetspolisen](https://via.tt.se/pressmeddelande/4702645/person-haktad-misstankt-for-forberedelse-till-sabotage?lang=sv&publisherId=3236713)
+- **Sverige.** En person häktades den 23 december misstänkt för förberedelse till sabotage. Åklagaren uppgav att händelsen gällde Karlskoga kommun. Kopplingen till ett möjligt mål inom försvarsindustrin kommer från medier. Målet och en eventuell statlig uppdragsgivare är obekräftade. [Säkerhetspolisen](https://via.tt.se/pressmeddelande/4702645/person-haktad-misstankt-for-forberedelse-till-sabotage?lang=sv&publisherId=3236713) · [SVT om häktningen](https://www.svt.se/nyheter/lokalt/orebro/person-haktad-for-forberedelse-till-sabotage) · [Svensk OSINT, vecka 52](https://veckobrevskartan.github.io/kommunal-s-kerhetsbrief-vecka-52-2026/)
 - **Baltikum och Polen.** Lettlands säkerhetstjänst VDD tillskriver rysk militär underrättelsetjänst uppdraget bakom branden mot en Ukrainastödjande förening i Riga. Polen rapporterade att en separat planerad mordbrand avvärjdes. Det nya är att myndigheterna redovisade sambandet mellan fallen. [Lettlands VDD](https://vdd.gov.lv/en/news/press-releases/vdd-in-cooperation-with-polish-partner-service-has-detained-the-arsonists-of-charity-organisation-tavi-draugi-building) · [Polska myndigheter](https://www.gov.pl/web/sluzby-specjalne/czterech-polakow-zatrzymanych-za-dzialania-na-rzecz-rosji)
 - **Tyskland och Frankrike.** Tyska myndigheter rapporterade ett avvärjt misstänkt attentat mot en tillverkare av drönarkomponenter. Uppdragsgivaren är obekräftad. Genomgången gav inget motsvarande verifierat nytt fall i Frankrike som påverkar bedömningen. [AP om det tyska ärendet](https://apnews.com/article/e81cdca79a157752ec4224092a7be670)
+
+### Norge · Likartade insynsbegäranden om vattenverk
+
+**Belagt.** Många norska kommuner fick ovanligt många likartade begäranden om insyn i uppgifter om vattenverk. Den 23 december skickade Norges justitie- och beredskapsdepartement vägledning om hur kommunerna ska pröva varje begäran och väga in vad uppgifter från flera kommuner kan visa sammantaget. Departementet kände då inte till syftet och hade inga hållpunkter för att dricksvattenförsörjningen var i fara. [Norges justitie- och beredskapsdepartement, 23 december](https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/) · [Departementets vägledning](https://www.regjeringen.no/no/dokumenter/veiledning-til-kommunene-om-handtering-av-innsynskrav-i-opplysninger-om-kritisk-infrastruktur-vannverk-mv/id3198513/)
+
+**Bedömning.** Mönstret kan tyda på systematisk informationsinhämtning. Vem som ligger bakom och i vilket syfte är okänt. För Sveriges del ökar värdet av att följa om likartade förfrågningar uppträder i flera kommuner eller sektorer. Det norska fallet ger i sig inget nytt stöd för att höja bedömningen av rysk hybridaktivitet i Sverige. [Norges justitie- och beredskapsdepartement](https://www.regjeringen.no/no/aktuelt/veiledning-om-kommunenes-handtering-av-innsynskrav/id3198512/)
+
+### Sverige · Sårbarheter i samhällsviktig verksamhet
+
+**Belagt.** BankID bekräftade överbelastningsangrepp den 21 och 24 december. Den första störningen påverkade även Västtrafiks biljettköp. Aktör och motiv är okända. Riksrevisionen fann samtidigt brister i framförhållning, överblick och anpassning av statens stöd till kommunerna för att skydda val. [SVT, 21 december](https://www.svt.se/nyheter/inrikes/driftstorning-hos-bankid) · [SVT, 24 december](https://www.svt.se/nyheter/inrikes/storningar-hos-bank-id) · [Svensk OSINT, vecka 52](https://veckobrevskartan.github.io/kommunal-s-kerhetsbrief-vecka-52-2026/) · [Riksrevisionen, 21 december](https://www.riksrevisionen.se/nyhetsarkiv/nyhetsarkiv/2026-12-21-behov-av-forbattrat-stod-till-kommunerna-vid-allmanna-val.html)
+
+**Bedömning.** BankID-fallet visar hur ett avbrott i en gemensam tjänst snabbt kan påverka annan samhällsservice. Valgranskningen visar var det förebyggande stödet behöver bli bättre. Underlaget räcker för att följa beredskapen, medan koppling till främmande makt är obelagd.
 
 ## Globalt stöd
 
